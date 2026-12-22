@@ -1,0 +1,6 @@
+name,specification,quantity,required_by
+Temperature sensor,"DHT22, digital",25,15/02/2027
+Relay module,"5 V, 1 channel, opto-isolated",30,15/02/2027
+Jumper wires,"Male to female, 20 cm, pack of 40",20,15/02/2027
+LCD display,"16x2, I2C backpack",25,22/02/2027
+Electrolytic capacitor,"100 uF, 25 V",200,22/02/2027
